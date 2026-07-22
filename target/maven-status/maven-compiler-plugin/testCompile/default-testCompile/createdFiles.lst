@@ -1,0 +1,2 @@
+com\sharding\engine\ShardingIntegrationTest.class
+com\sharding\spi\builtin\InlineShardingAlgorithmTest.class

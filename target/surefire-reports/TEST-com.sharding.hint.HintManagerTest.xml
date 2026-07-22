@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.sharding.hint.HintManagerTest" time="0.013" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="F:\ideaProjects\sharding\target\test-classes;F:\ideaProjects\sharding\target\classes;E:\apache-maven-3.9.9-bin\repository\com\alibaba\druid\1.2.20\druid-1.2.20.jar;E:\apache-maven-3.9.9-bin\repository\org\apache\groovy\groovy\4.0.15\groovy-4.0.15.jar;E:\apache-maven-3.9.9-bin\repository\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar;E:\apache-maven-3.9.9-bin\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar;E:\apache-maven-3.9.9-bin\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar;E:\apache-maven-3.9.9-bin\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;E:\apache-maven-3.9.9-bin\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter\5.10.1\junit-jupiter-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter-params\5.10.1\junit-jupiter-params-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;E:\apache-maven-3.9.9-bin\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="http://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="E:\env\Java\jdk1.8.0_341\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\zenghui\AppData\Local\Temp\surefire6757021145068818384\surefirebooter-20260721182348821_3.jar C:\Users\zenghui\AppData\Local\Temp\surefire6757021145068818384 2026-07-21T18-23-47_350-jvmRun1 surefire-20260721182348821_1tmp surefire_0-20260721182348821_2tmp"/>
+    <property name="surefire.test.class.path" value="F:\ideaProjects\sharding\target\test-classes;F:\ideaProjects\sharding\target\classes;E:\apache-maven-3.9.9-bin\repository\com\alibaba\druid\1.2.20\druid-1.2.20.jar;E:\apache-maven-3.9.9-bin\repository\org\apache\groovy\groovy\4.0.15\groovy-4.0.15.jar;E:\apache-maven-3.9.9-bin\repository\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar;E:\apache-maven-3.9.9-bin\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar;E:\apache-maven-3.9.9-bin\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar;E:\apache-maven-3.9.9-bin\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;E:\apache-maven-3.9.9-bin\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter\5.10.1\junit-jupiter-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter-params\5.10.1\junit-jupiter-params-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\jupiter\junit-jupiter-engine\5.10.1\junit-jupiter-engine-5.10.1.jar;E:\apache-maven-3.9.9-bin\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;E:\apache-maven-3.9.9-bin\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\zenghui"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="E:\env\Java\jdk1.8.0_341\jre"/>
+    <property name="basedir" value="F:\ideaProjects\sharding"/>
+    <property name="file.separator" value="\"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\zenghui\AppData\Local\Temp\surefire6757021145068818384\surefirebooter-20260721182348821_3.jar"/>
+    <property name="sun.boot.class.path" value="E:\env\Java\jdk1.8.0_341\jre\lib\resources.jar;E:\env\Java\jdk1.8.0_341\jre\lib\rt.jar;E:\env\Java\jdk1.8.0_341\jre\lib\jsse.jar;E:\env\Java\jdk1.8.0_341\jre\lib\jce.jar;E:\env\Java\jdk1.8.0_341\jre\lib\charsets.jar;E:\env\Java\jdk1.8.0_341\jre\lib\jfr.jar;E:\env\Java\jdk1.8.0_341\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_341-b10"/>
+    <property name="user.name" value="zenghui"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="E:\env\Java\jdk1.8.0_341\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="GBK"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="E:\apache-maven-3.9.9-bin\repository"/>
+    <property name="java.vendor.url.bug" value="http://bugreport.sun.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\zenghui\AppData\Local\Temp\"/>
+    <property name="java.version" value="1.8.0_341"/>
+    <property name="user.dir" value="F:\ideaProjects\sharding"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="E:\env\Java\jdk1.8.0_341\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;E:\software\Git\cmd;E:\software\cmder;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;F:\Maven\apache-maven-3.8.1\bin;E:\software\xshell\;E:\software\微信web开发者工具\dll;E:\env\nodejs\;E:\software\powershell7\7\;C:\Program Files\PyManager\;C:\Users\zenghui\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\zenghui\AppData\Local\Programs\Python\Python312\;C:\Users\zenghui\AppData\Local\Programs\Python\Launcher\;C:\Users\zenghui\.local\bin;%USERPROFILE%\AppData\Local\Microsoft\WindowsApps;C:\Users\zenghui\AppData\Local\Programs\EmEditor;c:\program files\esafenet\cobra docguard client;C:\Users\zenghui\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;F:\Maven\apache-maven-3.8.1\bin;E:\software\Fiddler;C:\Users\zenghui\AppData\Roaming\npm;E:\env\nodejs\node_global;C:\Users\zenghui\.bun\bin;E:\software\Microsoft VS Code\bin;E:\software\CatPawAI\bin;C:\Users\zenghui\AppData\Local\UGit\app-5.51.0\resources\app\git\cmd;C:\Users\zenghui\AppData\Local\UGit\bin;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.341-b10"/>
+    <property name="java.ext.dirs" value="E:\env\Java\jdk1.8.0_341\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="52.0"/>
+  </properties>
+  <testcase name="shouldBeThreadLocal" classname="com.sharding.hint.HintManagerTest" time="0.009"/>
+  <testcase name="shouldClearAfterClose" classname="com.sharding.hint.HintManagerTest" time="0.001"/>
+  <testcase name="shouldReturnEmptyForNonexistentTable" classname="com.sharding.hint.HintManagerTest" time="0.001"/>
+  <testcase name="shouldStoreAndRetrieveHintValue" classname="com.sharding.hint.HintManagerTest" time="0.001"/>
+</testsuite>
